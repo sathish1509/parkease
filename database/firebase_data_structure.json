@@ -1,0 +1,43 @@
+{
+  "zones": {
+    "zone_001": {
+      "name": "Downtown Central Park",
+      "location": {
+        "lat": 40.7128,
+        "lng": -74.0060
+      },
+      "stats": {
+        "total_available": 1,
+        "total_occupied": 1,
+        "total_reserved": 0,
+        "total_maintenance": 0
+      },
+      "slots": {
+        "slot_A1": {
+          "status": "available",
+          "last_updated": 1678886400000,
+          "device_status": "online",
+          "is_ev": false
+        },
+        "slot_A2": {
+          "status": "occupied",
+          "last_updated": 1678886450000,
+          "device_status": "online",
+          "is_ev": true
+        }
+      }
+    }
+  },
+  "users": {
+    "user_12345": {
+      "name": "John Doe",
+      "role": "driver",
+      "last_login": 1678886400000
+    },
+    "operator_001": {
+      "name": "City Parking Admin",
+      "role": "admin",
+      "last_login": 1678886000000
+    }
+  }
+}

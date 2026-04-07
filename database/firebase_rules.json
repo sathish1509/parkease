@@ -1,0 +1,41 @@
+{
+  "rules": {
+    "zones": {
+      ".read": "auth != null",
+      ".write": "root.child('users').child(auth.uid).child('role').val() === 'operator' || root.child('users').child(auth.uid).child('role').val() === 'admin'",
+      
+      "$zone_id": {
+        "slots": {
+          "$slot_id": {
+            ".write": "auth != null && (root.child('users').child(auth.uid).child('role').val() === 'device' || root.child('users').child(auth.uid).child('role').val() === 'operator' || root.child('users').child(auth.uid).child('role').val() === 'admin')",
+            
+            "status": {
+              ".validate": "newData.val() == 'available' || newData.val() == 'occupied' || newData.val() == 'reserved' || newData.val() == 'maintenance'"
+            },
+            
+            "last_updated": {
+              ".validate": "newData.isNumber()"
+            },
+            
+            "device_status": {
+              ".validate": "newData.val() == 'online' || newData.val() == 'offline'"
+            }
+          }
+        },
+        "stats": {
+          ".write": "auth != null && (root.child('users').child(auth.uid).child('role').val() === 'operator' || root.child('users').child(auth.uid).child('role').val() === 'admin')"
+        }
+      }
+    },
+    "users": {
+      "$user_id": {
+        ".read": "auth != null && (auth.uid === $user_id || root.child('users').child(auth.uid).child('role').val() === 'admin' || root.child('users').child(auth.uid).child('role').val() === 'operator')",
+        ".write": "auth != null && (auth.uid === $user_id || root.child('users').child(auth.uid).child('role').val() === 'admin')",
+        
+        "role": {
+           ".write": "auth != null && root.child('users').child(auth.uid).child('role').val() === 'admin'"
+        }
+      }
+    }
+  }
+}

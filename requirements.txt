@@ -1,0 +1,17 @@
+# System Requirements
+Node.js >= v16.14.0
+npm >= 7.0.0
+
+# Base Libraries
+react
+react-dom
+
+# Build / Development
+vite
+
+# Routing & Icons
+react-router-dom
+lucide-react
+
+# Inputs / Utilities
+react-phone-number-input
