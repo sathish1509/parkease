@@ -1,40 +1,56 @@
-# ParkSmart - IoT Smart Parking System
+# ParkEase
 
-A premium, interactive web dashboard for real-time parking management. Designed with a sleek glassmorphism aesthetic, ParkSmart allows admins to view live slot occupancies, securely authenticate into the system, and actively manage driver reservations.
+## 🚀 Description
 
-## ✨ Key Features
-- **Interactive Live Map**: A dynamic, interactive floor plan. Click on available parking slots to instantly pop up an assignment window.
-- **Global Context Engine**: Ensures that once a slot is booked, it perfectly syncs across the Dashboard, Live Map, and Manage Bookings pages without losing state on refresh.
-- **In-Depth Booking Controls**: Seamlessly edit existing reservations, change durations, or shuffle user slots on the fly while safeguarding against overlap.
-- **Secure Authentication UI**: Multi-view login and multi-step registration flow featuring mock OTP logic and localized phone formatting.
+ParkEase is a smart parking management platform that helps users find, reserve, and manage parking spaces efficiently. The project combines software and hardware components to provide real-time parking availability, online payments, and seamless parking management.
 
-## 🚀 Getting Started
+---
 
-Follow these instructions to set up the project locally on your machine.
+## ✨ Features (Planned)
 
-### 1. Prerequisites
-Before installing, ensure that your development machine has the core technologies installed listed in the `requirements.txt` file (specifically Node.js and its package manager).
+* 🚗 Search and reserve parking spaces
+* 📍 Real-time parking slot monitoring
+* 💳 Online payment integration
+* 🔌 Sensor-based vehicle detection
+* 🔔 Booking notifications and updates
+* 📊 Admin dashboard for parking management
+* 📜 Parking history and records
 
-### 2. Installation
-Open your terminal, navigate directly to your project directory (`parking-project-iot`), and install the needed NPM node modules:
+---
 
-```bash
-cd parking-project-iot
-npm install
-```
+## 🛠️ Tech Stack
 
-### 3. Running the Development Server
-Once dependencies are downloaded and the `node_modules` folder has securely propagated, spin up the fast development environment:
+### Software
 
-```bash
-npm run dev
-```
+* React.js
+* Node.js
+* Express.js
+* MongoDB
+* Razorpay
 
-Your terminal will log a ready address, typically `http://localhost:5173/`. Open that address within any modern web browser to interact with the dashboard!
+### Hardware
 
-## 🛠️ Build for Production
-If you are preparing deployments, run:
-```bash
-npm run build
-```
-This efficiently bundles the React scripts into static representations located within a newly spun `/dist` directory.
+* Arduino / ESP32
+* Ultrasonic or IR sensors
+
+### Tools
+
+* Git & GitHub
+* Postman
+* VS Code
+
+---
+
+## 📌 Project Status
+
+🚧 This project is currently under active development.
+
+Both the software platform and hardware modules are being developed to enable smart parking management and real-time slot monitoring.
+
+---
+
+## 🤝 Contributing
+
+Contributions are always welcome. Since ParkEase involves both software and hardware integration, contributors with knowledge of embedded systems, sensors, microcontrollers, and full-stack development are highly encouraged to participate.
+
+Feel free to fork the repository, create issues, and submit pull requests to help improve the project.
